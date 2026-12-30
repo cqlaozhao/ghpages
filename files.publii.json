@@ -2,7 +2,7 @@
     {
         "path": "404.html",
         "type": "file",
-        "md5": "77f95d422e88bdfa2b474d2625438333"
+        "md5": "ee9fd8dbf06d5e57a117f4cd1c424c27"
     },
     {
         "path": "assets",
@@ -32,7 +32,7 @@
     {
         "path": "/assets/css/style.css",
         "type": "file",
-        "md5": "469d8b1250cabd918257ec779b34541e"
+        "md5": "fd1e04fb4bb0497ed2745109fbb6a7bf"
     },
     {
         "path": "/assets/css/tailwind-input.css",
@@ -102,7 +102,7 @@
     {
         "path": "index.html",
         "type": "file",
-        "md5": "6030e05d6cb03418f82d23eac4aefa42"
+        "md5": "1b120a3861a461aa177bf7092b586d80"
     },
     {
         "path": "robots.txt",
@@ -112,7 +112,7 @@
     {
         "path": "sitemap.xml",
         "type": "file",
-        "md5": "935519e0cf3ac4ff5fca22e1664efc7d"
+        "md5": "54986c6e5f9f7329c9f817fc647f5fed"
     },
     {
         "path": "sitemap.xsl",
@@ -127,7 +127,17 @@
     {
         "path": "/tags/index.html",
         "type": "file",
-        "md5": "0fc624bef4df13ddf8493b04d2921bb1"
+        "md5": "465a9615e47e43a5817251fa97723a74"
+    },
+    {
+        "path": "testhome",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/testhome/index.html",
+        "type": "file",
+        "md5": "437469d5207b1316c624ccc9f6a05274"
     },
     {
         "path": "timeline",
@@ -137,6 +147,6 @@
     {
         "path": "/timeline/index.html",
         "type": "file",
-        "md5": "53631d862b1373eabf40e95060da10a6"
+        "md5": "0d4916d0450dba4aea8ffd26b9d82aaf"
     }
 ]
