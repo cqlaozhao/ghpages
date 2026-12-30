@@ -2,7 +2,7 @@
     {
         "path": "404.html",
         "type": "file",
-        "md5": "ee9fd8dbf06d5e57a117f4cd1c424c27"
+        "md5": "23669f2dda1fe7812d8d81e6407f2187"
     },
     {
         "path": "assets",
@@ -102,7 +102,62 @@
     {
         "path": "index.html",
         "type": "file",
-        "md5": "1b120a3861a461aa177bf7092b586d80"
+        "md5": "c8ef2462402b0a2d5ac699a3bab39e0f"
+    },
+    {
+        "path": "media",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "media/plugins",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "media/plugins/staticSearch",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/plugins/staticSearch/flexsearch.bundle.js",
+        "type": "file",
+        "md5": "4ad659cfc3abae60bd813f3a3704bfe9"
+    },
+    {
+        "path": "/media/plugins/staticSearch/flexsearch.lang.de.min.js",
+        "type": "file",
+        "md5": "224a3990807ffd43d4d54d59c82dda03"
+    },
+    {
+        "path": "/media/plugins/staticSearch/flexsearch.lang.en.min.js",
+        "type": "file",
+        "md5": "e276a19d50cec180e739fda780732719"
+    },
+    {
+        "path": "/media/plugins/staticSearch/flexsearch.lang.fr.min.js",
+        "type": "file",
+        "md5": "0e6a804c9bdeafa1d1ff72a14c36e432"
+    },
+    {
+        "path": "/media/plugins/staticSearch/index-version.js",
+        "type": "file",
+        "md5": "307df7f215e63ab1b0c4135ea759f505"
+    },
+    {
+        "path": "/media/plugins/staticSearch/index.js",
+        "type": "file",
+        "md5": "b26726210071b658381eee406c61722f"
+    },
+    {
+        "path": "/media/plugins/staticSearch/static.search.min.css",
+        "type": "file",
+        "md5": "1ea9c38f0d8e1ba2dd05127c8590444e"
+    },
+    {
+        "path": "/media/plugins/staticSearch/static.search.min.js",
+        "type": "file",
+        "md5": "4f47d83be9f3c558f7252a2e90915306"
     },
     {
         "path": "robots.txt",
@@ -110,9 +165,14 @@
         "md5": "813bd38c217696de2702fc91ac0df06c"
     },
     {
+        "path": "search.html",
+        "type": "file",
+        "md5": "46c969b5f81821af4f2f5e1e3f66b357"
+    },
+    {
         "path": "sitemap.xml",
         "type": "file",
-        "md5": "54986c6e5f9f7329c9f817fc647f5fed"
+        "md5": "da39aba1a08b11ff5abf95a4a18049fc"
     },
     {
         "path": "sitemap.xsl",
@@ -127,7 +187,17 @@
     {
         "path": "/tags/index.html",
         "type": "file",
-        "md5": "465a9615e47e43a5817251fa97723a74"
+        "md5": "aa93f33159e1281233838a14fb8a773a"
+    },
+    {
+        "path": "testcontact",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/testcontact/index.html",
+        "type": "file",
+        "md5": "485a9e7948c38bb5379b4ddca75d4f70"
     },
     {
         "path": "testhome",
@@ -137,7 +207,7 @@
     {
         "path": "/testhome/index.html",
         "type": "file",
-        "md5": "437469d5207b1316c624ccc9f6a05274"
+        "md5": "a1130358656102a32927627dbab296a5"
     },
     {
         "path": "timeline",
@@ -147,6 +217,6 @@
     {
         "path": "/timeline/index.html",
         "type": "file",
-        "md5": "0d4916d0450dba4aea8ffd26b9d82aaf"
+        "md5": "9942921404eaa1944b7c8941c8be28d7"
     }
 ]
