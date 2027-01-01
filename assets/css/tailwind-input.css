@@ -7,6 +7,8 @@
 
 @source "../../**/*.hbs";
 @source "../../assets/js/scripts.js";
+/* WYSIWYG / theme-setting content, exported from db.sqlite + configs by extract-content.js */
+@source "../../../tailwind-content-cache.html";
 
 @custom-variant dark (&:where(.dark, .dark *));
 
@@ -18,5 +20,99 @@
   ::backdrop,
   ::file-selector-button {
     border-color: var(--color-gray-200, currentColor);
+  }
+}
+
+@theme {
+  --color-brand-50: #f0f5ff;
+  --color-brand-100: #e0ecff;
+  --color-brand-200: #c2d9ff;
+  --color-brand-300: #94bcff;
+  --color-brand-400: #5e97ff;
+  --color-brand-500: #2e76ff;
+  --color-brand-600: #1667ff;
+  --color-brand-700: #0b4fd1;
+  --color-brand-800: #0f429c;
+  --color-brand-900: #123a7a;
+}
+
+/* ==========================================================================
+   Site palette override (unlayered so it also beats Publii-injected vars)
+   Primary surface : #F8FAFC (slate-50)
+   Dark headings   : #0F172A (slate-900)
+   Body text       : #475569 (slate-600)
+   Accent          : #1667FF (tech blue, links / buttons / active states)
+   ========================================================================== */
+:root:root {
+  --white: #ffffff;
+  --black: #0f172a;
+  --helper: #ffffff;
+  --dark: #0f172a;
+  --gray: #475569;
+  --light: #cbd5e1;
+  --lighter: #f1f5f9;
+  --page-bg: #f8fafc;
+  --color: #1667ff;
+  --text-color: #475569;
+  --headings-color: #0f172a;
+  --link-color: #0f172a;
+  --link-color-hover: #1667ff;
+  --nav-link-color: #0f172a;
+  --nav-link-color-hover: #0f172a;
+  --logo-color: #0f172a;
+  --info-color: #1667ff;
+}
+
+/* Recolour theme form-control SVGs (checkbox tick / radio dot) to the accent blue */
+input[type=checkbox]:checked + label:before,
+input[type=radio]:checked + label:before {
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 11 8'%3e%3cpolygon points='9.53 0 4.4 5.09 1.47 2.18 0 3.64 2.93 6.54 4.4 8 5.87 6.54 11 1.46 9.53 0' fill='%231667ff'/%3e%3c/svg%3e");
+}
+input[type=radio]:checked + label:before {
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3e%3ccircle cx='4' cy='4' r='4' fill='%231667ff'/%3e%3c/svg%3e");
+}
+
+/* Back-to-top: single fixed round button in the theme accent blue */
+button.footer__bttop {
+  right: 1.25rem;
+  bottom: 1.25rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  /* style.css sets width:auto!important inside a cascade layer; important
+     declarations from layers outrank unlayered ones, so min-width fixes the circle. */
+  width: 3rem;
+  min-width: 3rem;
+  height: 3rem;
+  padding: 0;
+  border: 0;
+  border-radius: 50% !important;
+  overflow: hidden;
+  color: #ffffff;
+  background: #1667ff;
+  box-shadow: 0 10px 24px -6px rgba(22, 103, 255, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+  cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.2s ease, background-color 0.2s ease, visibility 0.2s ease;
+}
+button.footer__bttop svg {
+  display: block;
+  width: 22px;
+  height: 22px;
+}
+button.footer__bttop:hover {
+  background: #0b4fd1;
+  transform: translateY(-2px);
+}
+button.footer__bttop:active {
+  transform: translateY(0) scale(0.95);
+}
+button.footer__bttop:focus-visible {
+  outline: none !important;
+  box-shadow: 0 0 0 3px var(--page-bg), 0 0 0 6px #1667ff;
+}
+@media (min-width: 56.25em) {
+  button.footer__bttop {
+    right: 2rem;
+    bottom: 2rem;
   }
 }
