@@ -1,3 +1,22 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss" source(none);
+
+/* Theme styles are bundled into the components layer so Tailwind utilities
+   (layer utilities) keep priority over theme rules, like the old v3 setup. */
+@import "./style.css" layer(components);
+@import "./menu.css" layer(components);
+
+@source "../../**/*.hbs";
+@source "../../assets/js/scripts.js";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* v3 compatibility: default border color was gray-200 instead of currentColor */
+@layer base {
+  *,
+  ::after,
+  ::before,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: var(--color-gray-200, currentColor);
+  }
+}

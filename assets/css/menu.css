@@ -1,0 +1,78 @@
+/* Navbar: light solid background (header bar + sticky state + mobile drawer) */
+.top,
+.top.sticky {
+  background-color: var(--lighter);
+  border-bottom: 1px solid rgba(23, 24, 30, .06);
+}
+
+.navbar_mobile_sidebar {
+  background: var(--lighter);
+}
+
+/* Non-active menu links: pill shape + light background on hover */
+.navbar .navbar__menu li:not(.active) > a,
+.navbar .navbar__menu li:not(.active) > span[role=button] {
+  border-radius: calc(var(--border-radius) * 10);
+  padding: calc(var(--baseline) * 1.25) calc(var(--baseline) * 2.2);
+  line-height: 1.25;
+  transition: background-color .2s ease-out, color .2s ease-out;
+}
+
+.navbar .navbar__menu li:not(.active) > a:hover,
+.navbar .navbar__menu li:not(.active) > a:focus-visible,
+.navbar .navbar__menu li:not(.active) > span[role=button]:hover,
+.navbar .navbar__menu li:not(.active) > span[role=button]:focus-visible {
+  background-color: rgba(23, 24, 30, .14);
+}
+
+.navbar_mobile_sidebar .navbar__menu li:not(.active) > a:hover {
+  border-radius: calc(var(--border-radius) * 6);
+}
+
+/* Active menu item (li.active from menuItemClasses) rendered as a button: hover / focus / pressed motion states */
+.navbar .navbar__menu li.active > a,
+.navbar .navbar__menu li.active > span[role=button] {
+  background-color: var(--dark);
+  border: 1px solid var(--dark);
+  border-radius: calc(var(--border-radius) * 10);
+  color: var(--helper);
+  padding: calc(var(--baseline) * 1.25) calc(var(--baseline) * 3);
+  font-variation-settings: "wght" var(--font-weight-bold);
+  line-height: 1.25;
+  will-change: transform;
+  transition: background-color .22s ease-out, border-color .22s ease-out, color .22s ease-out, box-shadow .22s ease-out, transform .18s cubic-bezier(.34, 1.56, .64, 1);
+}
+
+.navbar .navbar__menu li.active > a:hover {
+  background-color: var(--color);
+  border-color: var(--color);
+  color: var(--helper);
+  transform: translateY(-2px);
+  box-shadow: 0 .45rem .9rem -.25rem rgba(0, 0, 0, .35);
+}
+
+.navbar .navbar__menu li.active > a:focus-visible {
+  background-color: var(--color);
+  border-color: var(--color);
+  color: var(--helper);
+  outline: none;
+  transform: translateY(-1px);
+  box-shadow: 0 0 0 3px var(--page-bg), 0 0 0 6px var(--color);
+}
+
+.navbar .navbar__menu li.active > a:active {
+  background-color: var(--color);
+  border-color: var(--color);
+  color: var(--helper);
+  transform: translateY(0) scale(.96);
+  box-shadow: 0 .15rem .35rem rgba(0, 0, 0, .25);
+  filter: brightness(.92);
+  transition-duration: .08s;
+}
+
+@media (max-width: 56.1875em) {
+  .navbar_mobile_sidebar .navbar__menu li.active > a {
+    display: inline-block;
+    margin: .25rem 0;
+  }
+}
