@@ -116,3 +116,68 @@ button.footer__bttop:focus-visible {
     bottom: 2rem;
   }
 }
+
+/* Tag page sidebar: stay pinned across the whole card area */
+.tag-sidebar {
+  align-self: start;
+}
+@media (min-width: 64rem) {
+  .tag-sidebar {
+    position: -webkit-sticky;
+    position: sticky;
+    top: calc(var(--navbar-height) + 1.5rem);
+    max-height: calc(100vh - var(--navbar-height) - 3rem);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(148, 163, 184, 0.6) transparent;
+  }
+  .tag-sidebar::-webkit-scrollbar {
+    width: 6px;
+  }
+  .tag-sidebar::-webkit-scrollbar-thumb {
+    border-radius: 9999px;
+    background: rgba(148, 163, 184, 0.6);
+  }
+}
+
+/* Sidebar (tag page): product category card menu */
+.sidebar-menu a .sidebar-dot,
+.sidebar-menu li > span .sidebar-dot {
+  flex: none;
+  width: 0.375rem;
+  height: 0.375rem;
+  border-radius: 9999px;
+  background: #cbd5e1;
+  transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+.sidebar-menu a:hover .sidebar-dot {
+  background: #1667ff;
+  transform: scale(1.2);
+}
+.sidebar-menu li.active > a,
+.sidebar-menu li > span[aria-current="page"] {
+  color: #ffffff;
+  background: linear-gradient(135deg, #2e76ff 0%, #1667ff 55%, #0b4fd1 100%);
+  box-shadow: 0 12px 24px -12px rgba(22, 103, 255, 0.8), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+}
+.sidebar-menu li.active > a:hover {
+  color: #ffffff;
+  background: linear-gradient(135deg, #3d82ff 0%, #1a6bff 55%, #0d55dd 100%);
+}
+.sidebar-menu li.active > a .sidebar-dot,
+.sidebar-menu li > span[aria-current="page"] .sidebar-dot {
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.28);
+}
+.sidebar-menu li.active > a .sidebar-chevron {
+  color: #ffffff;
+}
+.sidebar-menu li.active-parent > a {
+  color: #0b4fd1;
+  font-weight: 600;
+  background: #eef4ff;
+}
+.sidebar-menu li.active-parent > a .sidebar-dot {
+  background: #1667ff;
+}
